@@ -1,0 +1,16 @@
+name = "calculo-imposto-renda-fortran"
+version = "0.1.0"
+license = "MIT"
+author = "lucasromualdo"
+maintainer = "lucasromualdo"
+copyright = "2026"
+
+[build]
+auto-executables = false
+auto-tests = false
+auto-examples = false
+
+[[executable]]
+name = "calculo-ir"
+source-dir = "app"
+main = "main.f90"
